@@ -1,17 +1,17 @@
 /**
  * Securiaxe & idcc1351.fr — Configuration Production Émetteur & Canaux de Vente
- * SIREN 849 261 870
+ * SIREN 132 552 233
  */
 window.COS_OPERATIONS_CONFIG = window.OMNISECUR_CONFIG = {
   issuer: {
-    raison: "Securiaxe",
+    raison: "Atlas Global Trading",
     enseigne: "Securiaxe",
-    rep: "Direction Securiaxe",
-    capital: "Entreprise Individuelle (SIREN 849 261 870)",
-    siege: "Albi (81)",
-    siren: "849 261 870 00018",
-    tvaRegime: "293B",
-    tvaNum: ""
+    rep: "Mounir NAIT MOHAND, président",
+    capital: "SAS à associé unique au capital de 500 € — RCS Albi 132 552 233",
+    siege: "10 avenue du Président Kennedy, 81000 Albi",
+    siren: "132 552 233 00018",
+    tvaRegime: "20",
+    tvaNum: "FR70132552233"
   },
   channels: {
     domainUrl: "https://idcc1351.fr",

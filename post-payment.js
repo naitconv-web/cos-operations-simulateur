@@ -69,7 +69,7 @@
     if (ext.issuer) base.issuer = Object.assign({}, ext.issuer);
     if (ext.channels) base.channels = Object.assign({}, ext.channels);
     try {
-      var raw = localStorage.getItem("omnisecur_prod_v1_cfg");
+      var raw = localStorage.getItem("omnisecur_prod_v2_atlas_cfg");
       if (raw) {
         var p = JSON.parse(raw);
         if (p && p.issuer) base.issuer = Object.assign(base.issuer, p.issuer);
