@@ -930,15 +930,15 @@ MOBILE_OVERFLOW: False
 
 | Fichier de production | Taille exacte | Empreinte cryptographique `SHA-256` |
 | :--- | :---: | :--- |
-| `index.html` | `57 290 octets` | `9ffa9646b7cea1c403622abd38253534f89f7a1744fdfab6278e3878c5501513` |
-| `app.js` | `77 003 octets` | `d5dbc65d3826d0ddfc28b42e45494acef59c84ea9ad6682184236945efe04857` |
+| `index.html` | `57 167 octets` | `cfcea1cbc4f0626bae6d6d39211f5f3c7915a24ef8446ed5a58c054e4698946a` |
+| `app.js` | `76 674 octets` | `424acf782f811516b14f59790aa94c1f3a19b41428c62d3a4e3438d3998ca2eb` |
 | `calculator-engine.js` | `22 358 octets` | `2350892bb95f7b4271105d553d9ade03a101e4ad769b62759cfd9c8114506b21` |
 | `styles.css` | `34 214 octets` | `f10dc695f044ee48a7d2599c3f28a113621c5b26a0f372796c59987a3f3ea096` |
 | `.htaccess` | `1 348 octets` | `6c60096bbb8f292632b5cf2979c0d1f06871b2e49e9612adbd36d891594c58fd` |
-| `cgv-rgpd.html` | `9 377 octets` | `11a32653756cae1e04a25f32b3791f2512a3823ffa305a566c0b2c6701310f70` |
-| `mentions-legales.html` | `4 092 octets` | `1bf02ec2c914910c0ededb903cc32b6fe1f8267c18c23a71159027d319c7178c` |
-| `boutique/index.html` | `24 626 octets` | `deaa6de009f2b73a15914274e08af91bfeb65e21cc57aadf6b30d59c65055ef8` |
-| `boutique/boutique.js` | `38 933 octets` | `6cd1fd9d6561bcb2a70f62179ea9152974987e8e4a1ba4699d8d3a79a60d406f` |
+| `cgv-rgpd.html` | `9 234 octets` | `8707909280c68cc80a61584e404a7baaefabdb7c9ceaa3eaa63b555880bbae80` |
+| `mentions-legales.html` | `4 092 octets` | `9c91fad05dd63f267d74c0bd0e11464ceb0e87a252f9c58f6608f812e6352b69` |
+| `boutique/index.html` | `24 485 octets` | `cfacb746790e74ae4dc9dfae7f5fb2aa6c0d21c015bd41f6df7b02d52da96012` |
+| `boutique/boutique.js` | `38 709 octets` | `e7637e13544e4a644760baad3d8b852709a2159185c559fc52428a9713b951f5` |
 
 ---
 
