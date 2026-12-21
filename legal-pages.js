@@ -60,7 +60,7 @@
         ["Titulaire légal (LCEN art. 6-III-1)", "Atlas Global Trading — SAS à associé unique, représentée par son président Mounir NAIT MOHAND"],
         ["Forme juridique & Registre", "SAS à associé unique immatriculée au RCS d'Albi (SIREN 132 552 233)"],
         ["Directeur de la publication", "Mounir NAIT MOHAND"],
-        ["Domiciliation / Siège (RNE)", iss.siege || "81000 Albi (Tarn — France · adresse postale complète du siège RNE figurant sur toute facture/devis émis et communicable sur simple demande B2B)"],
+        ["Domiciliation / Siège (RNE)", iss.siege || "10 avenue du Président Kennedy, 81000 Albi"],
         ["Identifiant SIREN / SIRET", iss.siren ? iss.siren : "132 552 233 00018 (Activité : Conseil, ingénierie documentaire & édition d'outils B2B)"],
         ["Régime TVA applicable", tvaTxt],
         ["Hébergeur (Raison, Adresse, Tél.)", ch.hostProvider ? ch.hostProvider : "o2switch SASU — Chemin des Pardiaux, 63000 Clermont-Ferrand, France (Tél. : +33 4 44 44 60 40)"],
