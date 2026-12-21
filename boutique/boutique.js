@@ -1,7 +1,7 @@
 (function () {
   "use strict";
 
-  var LS_CFG = "omnisecur_prod_v1_cfg";
+  var LS_CFG = "omnisecur_prod_v2_atlas_cfg";
 
   var CATALOG = {
     1: {
@@ -182,14 +182,14 @@
   function getBaseConfig() {
     var base = {
       issuer: {
-        raison: "Securiaxe",
+        raison: "Atlas Global Trading",
         enseigne: "Securiaxe",
-        rep: "Direction Securiaxe",
-        capital: "Entreprise Individuelle (SIREN 849 261 870)",
-        siege: "Albi (81)",
-        siren: "849 261 870 00018",
-        tvaRegime: "293B",
-        tvaNum: ""
+        rep: "Mounir NAIT MOHAND, président",
+        capital: "SAS à associé unique au capital de 500 € — RCS Albi 132 552 233",
+        siege: "10 avenue du Président Kennedy, 81000 Albi",
+        siren: "132 552 233 00018",
+        tvaRegime: "20",
+        tvaNum: "FR70132552233"
       },
       channels: {
         domainUrl: "",
@@ -240,7 +240,7 @@
         }
       }
     } catch (e) {}
-    cfg.issuer.tvaRegime = cfg.issuer.tvaRegime === "20" ? "20" : "293B";
+    cfg.issuer.tvaRegime = "20";
     cfg.channels.calUrl = sanitizeExternalUrl(cfg.channels.calUrl);
     cfg.channels.cardGlobalUrl = sanitizeExternalUrl(cfg.channels.cardGlobalUrl);
     cfg.channels.paypalLink = sanitizeExternalUrl(cfg.channels.paypalLink);
@@ -369,7 +369,7 @@
       monthlyTtc: monthlyTtc,
       tvaPct: tvaPct,
       tvaAmt: tvaAmt,
-      tvaMention: tvaPct === 0 ? "TVA non applicable — art. 293 B du CGI / art. L. 223-3 du CIBS (franchise en base)" : ("TVA 20 % (" + (cfg.issuer.tvaNum || "FR...") + ")"),
+      tvaMention: tvaPct === 0 ? "TVA normale 20 %" : ("TVA 20 % (" + (cfg.issuer.tvaNum || "FR...") + ")"),
       ttc: ttc,
       modeRaw: modeRaw,
       dueNowPct: dueNowPct,
@@ -473,7 +473,7 @@
     var iss = cfg.issuer;
     return [
       "Art. 1 — Objet, Loyauté contractuelle (art. 1104 et 1112-1 C. civ.) & Périmètre hors activité CNAPS : Prestation B2B d'édition logicielle, d'ingénierie documentaire et d'outillage de chiffrage, strictement hors activités réglementées du Livre VI du Code de la sécurité intérieure (art. L.611-1 CSI) et hors conseil juridique ou comptable réglementé.",
-      "Art. 2 — Prix, TVA, Sécurité IBAN & Règlements : Régime fiscal unique appliqué : " + (iss.tvaRegime === "20" ? "TVA normale 20 %" : "TVA non applicable — art. 293 B du CGI (codifié à l'art. L. 223-3 du CIBS, franchise en base)") + ". Règlement par virement SEPA instantané sur Proforma/Bon de Commande (acompte ou comptant — Sécurité anti-fraude B2B : vérifiez systématiquement la concordance du RIB officiel Securiaxe rattaché au SIREN 849 261 870 avant virement), lien bancaire CB ou prélèvement SEPA. Conformément aux art. L.441-10 et D.441-5 C. com., tout retard entraîne des pénalités (3 × taux légal) + indemnité forfaitaire de 40 €.",
+      "Art. 2 — Prix, TVA, Sécurité IBAN & Règlements : Régime fiscal unique appliqué : " + (iss.tvaRegime === "20" ? "TVA normale 20 %" : "TVA normale 20 %") + ". Règlement par virement SEPA instantané sur Proforma/Bon de Commande (acompte ou comptant — Sécurité anti-fraude B2B : vérifiez systématiquement la concordance du RIB officiel Securiaxe rattaché au SIREN 132 552 233 avant virement), lien bancaire CB ou prélèvement SEPA. Conformément aux art. L.441-10 et D.441-5 C. com., tout retard entraîne des pénalités (3 × taux légal) + indemnité forfaitaire de 40 €.",
       "Art. 3 — Délais & Obligation de moyens : Livraison numérique immédiate dès confirmation d'encaissement pour le Pack 1 ; atelier sous 48h ouvrées pour le Pack 2 ; livraison sous 48h ouvrées dès réception de 100 % des pièces J0 pour le Pack 3 (1 lot <= 15 p., max 2 dossiers simultanés). Le prestataire est tenu à une obligation de moyens sans garantie d'attribution.",
       "Art. 4 — Propriété intellectuelle : Licence d'usage interne, personnelle et non transférable accordée à l'entité cliente après paiement complet. Toute revente ou diffusion publique est interdite.",
       "Art. 5 — Responsabilité & RGPD (Art. 13/28 & BYOK) : Responsabilité plafonnée au montant HT encaissé. Securiaxe n'entraîne aucun modèle IA sur vos données ; en mode BYOK local, la clé API reste en sessionStorage sur le poste du Client sans transit par nos serveurs (le traitement par le fournisseur API choisi relevant des conditions de ce fournisseur). Purge des pièces confiées sous 30 jours après clôture.",
@@ -497,9 +497,9 @@
       '<div class="bc-head">' +
         '<div>' +
           '<h4>BON DE COMMANDE &amp; PROFORMA B2B — ' + esc(o.ref) + '</h4>' +
-          '<div><b>' + esc(cfg.issuer.enseigne || cfg.issuer.raison) + ' — EI</b></div>' +
+          '<div><b>' + esc(cfg.issuer.enseigne || cfg.issuer.raison) + ' — SAS</b></div>' +
           '<div>' + esc(cfg.issuer.capital) + ' &middot; Siège : ' + esc(cfg.issuer.siege) + ' &middot; SIREN : ' + esc(cfg.issuer.siren) + '</div>' +
-          '<div style="font-size:11.5px;color:#475569">Mention légale EI (art. L.526-22, R.526-27 &amp; R.123-237 C. com.) : identité complète de l\'entrepreneur individuel figurant aux Mentions légales et sur la facture définitive émise.</div>' +
+          '<div style="font-size:11.5px;color:#475569">Mention légale : identité complète de la société figurant aux Mentions légales et sur la facture définitive émise.</div>' +
           (contactParts.length ? '<div>Contact : ' + esc(contactParts.join(" · ")) + '</div>' : '') +
         '</div>' +
         '<div style="text-align:right">' +
@@ -518,8 +518,8 @@
       '<div class="bc-totals">' +
         '<div>' +
           '<div><b>Modalité choisie :</b> ' + (o.modeRaw === "4x" ? ("Paiement en 4x (" + fmtMoney(o.q4x) + " / mois)") : ("Acompte " + o.dueNowPct + " % à la commande (" + fmtMoney(o.dueNowTtc) + ") · Solde (" + fmtMoney(o.soldeTtc) + ")")) + '</div>' +
-          (cfg.channels.iban ? '<div><b>Virement IBAN :</b> ' + esc(cfg.channels.iban) + (cfg.channels.bic ? ' · BIC : ' + esc(cfg.channels.bic) : '') + ' · <b>Libellé :</b> ' + esc(o.ref) + '</div>' : '<div><b>Règlement :</b> Virement SEPA sur RIB officiel Securiaxe (SIREN 849 261 870) / Lien Bancaire Pro / PayPal 4x</div>') +
-          '<div style="font-size:11.5px;color:#475569;margin-top:3px"><b>Sécurité anti-fraude B2B :</b> vérifiez systématiquement la concordance du RIB officiel Securiaxe (SIREN 849 261 870) rattaché à votre Bon de Commande avant exécution du virement.</div>' +
+          (cfg.channels.iban ? '<div><b>Virement IBAN :</b> ' + esc(cfg.channels.iban) + (cfg.channels.bic ? ' · BIC : ' + esc(cfg.channels.bic) : '') + ' · <b>Libellé :</b> ' + esc(o.ref) + '</div>' : '<div><b>Règlement :</b> Virement SEPA sur RIB officiel Securiaxe (SIREN 132 552 233) / Lien Bancaire Pro / PayPal 4x</div>') +
+          '<div style="font-size:11.5px;color:#475569;margin-top:3px"><b>Sécurité anti-fraude B2B :</b> vérifiez systématiquement la concordance du RIB officiel Securiaxe (SIREN 132 552 233) rattaché à votre Bon de Commande avant exécution du virement.</div>' +
         '</div>' +
         '<div style="text-align:right">' +
           '<div>Total HT : <b>' + fmtMoney(o.ht) + '</b></div>' +
@@ -529,7 +529,7 @@
       '</div>' +
       '<div class="bc-cgv-box"><b>CONDITIONS GÉNÉRALES DE VENTE B2B SIMPLIFIÉES :</b>' + cgvHtml + '</div>' +
       '<div style="display:flex;justify-content:space-between;gap:20px;margin-top:18px;font-size:12px">' +
-        '<div style="flex:1;border-top:1px solid #cbd5e1;padding-top:6px"><b>Pour ' + esc(cfg.issuer.raison) + ' (EI — SIREN 849 261 870)</b><br>' + esc(cfg.issuer.rep) + '</div>' +
+        '<div style="flex:1;border-top:1px solid #cbd5e1;padding-top:6px"><b>Pour ' + esc(cfg.issuer.raison) + ' (SAS — SIREN 132 552 233)</b><br>' + esc(cfg.issuer.rep) + '</div>' +
         '<div style="flex:1;border-top:1px solid #cbd5e1;padding-top:6px"><b>Bon pour accord &amp; acceptation des CGV — Le Client</b><br>Date, cachet et signature précédés de la mention « Bon pour accord »</div>' +
       '</div>';
   }
@@ -613,7 +613,7 @@
       if ($("admPaypal")) $("admPaypal").value = c.channels.paypalLink || "";
       if ($("admGc")) $("admGc").value = c.channels.gocardlessLink || "";
       if ($("admSiren")) $("admSiren").value = c.issuer.siren || "";
-      if ($("admTvaRegime")) $("admTvaRegime").value = c.issuer.tvaRegime || "293B";
+      if ($("admTvaRegime")) $("admTvaRegime").value = "20";
     }
 
     function readAdmin() {
@@ -625,7 +625,7 @@
       c.channels.paypalLink = sanitizeExternalUrl($("admPaypal") ? $("admPaypal").value.trim() : "");
       c.channels.gocardlessLink = sanitizeExternalUrl($("admGc") ? $("admGc").value.trim() : "");
       if ($("admSiren")) c.issuer.siren = $("admSiren").value.trim();
-      if ($("admTvaRegime")) c.issuer.tvaRegime = $("admTvaRegime").value === "20" ? "20" : "293B";
+      if ($("admTvaRegime")) c.issuer.tvaRegime = "20";
       return c;
     }
 
