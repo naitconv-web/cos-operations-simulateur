@@ -862,7 +862,7 @@
         '<div>' +
           '<h4>DIAGNOSTIC DE CONFORMITÉ ÉCONOMIQUE &amp; CONVENTIONNELLE — IDCC 1351</h4>' +
           '<div><b>Référentiel technique indépendant :</b> <code>idcc1351.fr</code> — Édité par <b>' + esc(cfg.issuer.enseigne || "Securiaxe") + ' (SAS)</b></div>' +
-          '<div>SIREN/SIRET : ' + esc(cfg.issuer.siren || "132 552 233 00018") + ' &middot; Siège : ' + esc(cfg.issuer.siege || "10 avenue du Président Kennedy, 81000 Albi") + ' &middot; Hors activité CNAPS (art. L.611-1 CSI &amp; art. 1104 / 1112-1 C. civ.)</div>' +
+          '<div>SIREN/SIRET : ' + esc(cfg.issuer.siren || "132 552 233 00018") + ' &middot; Hors activité CNAPS (art. L.611-1 CSI &amp; art. 1104 / 1112-1 C. civ.)</div>' +
           '<div style="font-size:11.5px;color:#475569;margin-top:2px">Non affilié aux organisations paritaires de branche, au Ministère du Travail ou au CNAPS.</div>' +
         '</div>' +
         '<div style="text-align:right">' +
